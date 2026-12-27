@@ -3,6 +3,7 @@ name = "driverviewer"
 version = "0.1.0"
 edition = "2024"
 description = "Fast disk space analyzer for Windows"
+license = "MIT"
 
 [dependencies]
 rayon = "1.12"

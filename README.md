@@ -45,3 +45,7 @@ No installation is needed.
 | `src/win.rs` | Windows API wrappers |
 
 `cargo test` runs the tests. `cargo test -- --ignored` also tests the Recycle Bin.
+
+## License
+
+[MIT](LICENSE)
